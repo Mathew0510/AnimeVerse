@@ -1,0 +1,123 @@
+animeverse/
+│
+├── client/
+│   ├── public/
+│   │   └── logo.png
+│   │
+│   ├── src/
+│   │   ├── assets/
+│   │   │   ├── images/
+│   │   │   └── icons/
+│   │   │
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── AnimeCard.jsx
+│   │   │   ├── HeroSection.jsx
+│   │   │   ├── SearchBar.jsx
+│   │   │   ├── GenreFilter.jsx
+│   │   │   ├── EpisodeCard.jsx
+│   │   │   ├── VideoPlayer.jsx
+│   │   │   ├── LoadingSpinner.jsx
+│   │   │   └── ProtectedRoute.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── AnimeList.jsx
+│   │   │   ├── AnimeDetails.jsx
+│   │   │   ├── WatchEpisode.jsx
+│   │   │   ├── Search.jsx
+│   │   │   ├── Genres.jsx
+│   │   │   ├── Trending.jsx
+│   │   │   ├── Watchlist.jsx
+│   │   │   ├── History.jsx
+│   │   │   ├── Profile.jsx
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── About.jsx
+│   │   │   ├── Contact.jsx
+│   │   │   └── NotFound.jsx
+│   │   │
+│   │   ├── admin/
+│   │   │   ├── AdminLayout.jsx
+│   │   │   ├── AdminDashboard.jsx
+│   │   │   ├── AddAnime.jsx
+│   │   │   ├── ManageAnime.jsx
+│   │   │   ├── EditAnime.jsx
+│   │   │   ├── AddEpisode.jsx
+│   │   │   ├── ManageEpisodes.jsx
+│   │   │   ├── ManageUsers.jsx
+│   │   │   ├── ManageReviews.jsx
+│   │   │   └── Analytics.jsx
+│   │   │
+│   │   ├── context/
+│   │   │   ├── AuthContext.jsx
+│   │   │   └── WatchContext.jsx
+│   │   │
+│   │   ├── services/
+│   │   │   ├── api.js
+│   │   │   ├── authApi.js
+│   │   │   ├── animeApi.js
+│   │   │   ├── episodeApi.js
+│   │   │   └── userApi.js
+│   │   │
+│   │   ├── utils/
+│   │   │   └── formatDate.js
+│   │   │
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   │
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/
+│   ├── config/
+│   │   ├── db.js
+│   │   └── cloudinary.js
+│   │
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── animeController.js
+│   │   ├── episodeController.js
+│   │   ├── userController.js
+│   │   ├── reviewController.js
+│   │   ├── watchlistController.js
+│   │   ├── historyController.js
+│   │   └── analyticsController.js
+│   │
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Anime.js
+│   │   ├── Episode.js
+│   │   ├── Review.js
+│   │   ├── Watchlist.js
+│   │   └── WatchHistory.js
+│   │
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── animeRoutes.js
+│   │   ├── episodeRoutes.js
+│   │   ├── userRoutes.js
+│   │   ├── reviewRoutes.js
+│   │   ├── watchlistRoutes.js
+│   │   ├── historyRoutes.js
+│   │   └── analyticsRoutes.js
+│   │
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   ├── adminMiddleware.js
+│   │   ├── uploadMiddleware.js
+│   │   └── errorMiddleware.js
+│   │
+│   ├── uploads/
+│   │   ├── posters/
+│   │   ├── banners/
+│   │   └── videos/
+│   │
+│   ├── server.js
+│   ├── package.json
+│   └── .env
+│
+├── README.md
+└── project-report.md
